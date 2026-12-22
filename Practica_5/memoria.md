@@ -144,7 +144,7 @@ distancia = math.hypot(x - pose.x, y - pose.y)
 error = normalizar(math.atan2(y - pose.y, x - pose.x) - pose.yaw)
 ```
 
-Si el error supera **0,08 rad** en valor absoluto, el robot gira sobre sí mismo con una velocidad angular limitada a **1 rad/s** en cada sentido. Cuando está orientado y tiene espacio por delante, empieza a avanzar.
+Cuando está orientado y tiene espacio por delante, empieza a avanzar.
 
 ```python
 HAL.setV(min(0.30, 3 * distancia))
@@ -177,7 +177,7 @@ if not camino:
     break
 ```
 
-En ese momento ya no encuentro un objetivo gris accesible desde la celda actual con los movimientos y el margen permitidos. Todavía pueden quedar zonas grises, por ejemplo al otro lado de un paso demasiado estrecho para el robot.
+En ese momento ya no encuentro un objetivo gris accesible desde la celda actual con los movimientos y el margen permitidos.
 
 ## Conclusión
 
@@ -187,4 +187,5 @@ He utilizado dos escalas distintas. El láser actualiza el mapa hasta **3,5 m** 
 
 ## Vídeo de demostración
 
-<!-- Añade aquí el enlace al vídeo de esta práctica. -->
+[Screencast from 2026-12-22 22-03-32.webm](https://github.com/user-attachments/assets/41ca8bb4-db8e-43d9-8add-c150f71f3b37)
+
