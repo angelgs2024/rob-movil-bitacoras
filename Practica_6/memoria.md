@@ -207,4 +207,5 @@ He utilizado **250 partículas y 20 rayos por partícula** para limitar el núme
 
 ## Vídeo de demostración
 
-<!-- Añade aquí el enlace al vídeo de esta práctica. -->
+[Screencast from 2026-12-22 19-46-21.webm](https://github.com/user-attachments/assets/343840ed-36f6-4828-9261-11c3ec4da33b)
+
